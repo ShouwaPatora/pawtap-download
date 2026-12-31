@@ -8,6 +8,10 @@
 
 > **下載前請先閱讀[測試版免責聲明](#disclaimer)。** 請保留系統鍵盤，測試時避免輸入敏感資料。
 
+**[📱 iPhone 點這裡安裝貓掌打字（免掃碼）](https://shouwapatora.github.io/pawtap-download/)**
+
+已在 a-Shell mini 設定好 BariStore 的朋友，請用 Safari 開啟上方連結，點「用 BariStore 安裝貓掌打字」並確認下載。第一次使用請先看 [BariStore 三步設定](#baristore)。
+
 | 裝置 | 下載 | 安裝方式 |
 | --- | --- | --- |
 | Android | [下載 PawTap.apk](https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.apk) | 直接安裝，打開「貓掌打字」並依畫面啟用鍵盤 |
@@ -51,10 +55,21 @@ PawTap 支援 **iOS 16 以上**。用 Safari 下載 IPA 後，還要用自己的
 
 #### 3. 安裝並試打
 
-1. 用 Safari [下載 PawTap.ipa](https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.ipa)，不用解壓縮。
-2. 回 BariStore，點「精選」右上角的 **添加 IPA → 選取檔案**，從「下載項目」選 `PawTap.ipa`。**保持「移除延伸功能」關閉**，再按「安裝」，才能保留鍵盤。
+1. 用 Safari [開啟手機安裝頁](https://shouwapatora.github.io/pawtap-download/)，點 **用 BariStore 安裝貓掌打字**，選「打開」並確認下載。如果在 LINE 裡點了沒反應，請從選單改用 Safari 開啟。
+2. 確認是 PawTap，**保持「移除延伸功能」關閉**，再按「安裝」，才能保留鍵盤。
 3. 打開一次 PawTap。若顯示「不受信任的開發者」，到「設定 → 一般 → VPN 與裝置管理」，只信任剛才自己簽署的帳號。
 4. 到「設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤」選 **貓掌打字**。打開「備忘錄」，長按 🌐 切換試打，不用開「允許完整取用」。
+
+**按鈕沒反應？** [直接下載 PawTap.ipa](https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.ipa)，再到 BariStore「精選 → 添加 IPA → 選取檔案」，從「下載項目」選 `PawTap.ipa`，接著照上面第 2 點操作。
+
+<a id="qr"></a>
+#### 在電腦上看這一頁？用 iPhone 掃碼
+
+用已設定好 BariStore 的 iPhone 掃描，或[直接點這裡免掃碼](https://shouwapatora.github.io/pawtap-download/)。
+
+<a href="https://shouwapatora.github.io/pawtap-download/"><img src="docs/PawTap-BariStore-QR.png" width="212" height="212" alt="PawTap 安裝 QR Code，點圖開啟手機安裝頁"></a>
+
+[開啟原尺寸 QR Code](https://shouwapatora.github.io/pawtap-download/PawTap-BariStore-QR.png)
 
 **每週續簽**　免費簽章有效期為 7 天。建議第 6 天連上 Wi-Fi 和 Clash Mi，打開 BariStore → **我的 App → 全部重新整理**，確認到期日有更新。安裝或續簽完成後可以中斷 Clash Mi 連線。
 
