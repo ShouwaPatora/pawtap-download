@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fff6e5">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>更新貓掌打字｜PawTap iPhone 版</title>
+<meta name="description" content="已用 BariStore 安裝貓掌打字？用 iPhone 的 Safari 開啟，直接取得最新版。請保留舊版與鍵盤擴充。">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgYXJpYS1oaWRkZW49InRydWUiPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI3OCIgaGVpZ2h0PSI3OCIgcng9IjIzIiBmaWxsPSIjZmZjZTgzIi8+CiAgPGcgZmlsbD0iIzczMzkxNCI+PGVsbGlwc2UgY3g9IjE3IiBjeT0iMzIiIHJ4PSI2IiByeT0iOSIgdHJhbnNmb3JtPSJyb3RhdGUoLTI4IDE3IDMyKSIvPjxlbGxpcHNlIGN4PSIzMSIgY3k9IjIxIiByeD0iNi42IiByeT0iOSIgdHJhbnNmb3JtPSJyb3RhdGUoLTEwIDMxIDIxKSIvPjxlbGxpcHNlIGN4PSI0OSIgY3k9IjIxIiByeD0iNi42IiByeT0iOSIgdHJhbnNmb3JtPSJyb3RhdGUoMTAgNDkgMjEpIi8+PGVsbGlwc2UgY3g9IjYzIiBjeT0iMzIiIHJ4PSI2IiByeT0iOSIgdHJhbnNmb3JtPSJyb3RhdGUoMjggNjMgMzIpIi8+CiAgPHBhdGggZD0iTTQwIDMzQzUwIDMzIDYyIDQ5IDYyIDU2UTYyIDY4IDUwIDY1UTQwIDYxIDMwIDY1UTE4IDY4IDE4IDU2QzE4IDQ5IDMwIDMzIDQwIDMzIi8+PC9nPgogIDxwYXRoIGQ9Ik0zMCA1MXEzLTUgNiAwbTggMHEzLTUgNiAwbS0xMyA0cTMgNCA2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZjZlNSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4=">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#40291d;--soft:#765749;--accent:#a83814;--rule:#efdcca}
+body{margin:0;min-height:100svh;display:grid;place-items:center;color:var(--ink);background:#fff6e5;font:1rem/1.6 system-ui,-apple-system,"PingFang TC",sans-serif}
+main{width:min(100%,454px);min-width:0;padding:max(18px,env(safe-area-inset-top)) 18px max(22px,env(safe-area-inset-bottom))}
+header,header strong,.go,footer{display:flex;align-items:center}
+header{justify-content:space-between;padding:0 4px;font-size:.9rem;color:var(--soft)}
+header strong{gap:8px;font-size:1.1rem;color:var(--ink);letter-spacing:.02em}
+header svg{width:32px;height:32px}
+.art{display:block;width:min(210px,60%);height:auto;margin:clamp(14px,3vh,30px) auto -2px;position:relative}
+article{background:#fffefd;border:1px solid #f0d8b6;border-radius:26px;padding:clamp(17px,5vw,25px);box-shadow:0 5px 0 #f6e6cc}
+h1,p,ol{margin:0}
+h1{text-align:center;font-size:clamp(1.55rem,6.7vw,1.9rem);line-height:1.35;letter-spacing:.04em}
+.intro{text-align:center;color:var(--soft);font-size:.94rem;margin-top:6px}
+ol{list-style:none;padding:0;margin:20px 0;counter-reset:step;display:grid;gap:12px}
+li{counter-increment:step;display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline}
+li::before{content:counter(step);background:#ffedcf;color:#87300d;border-radius:50%;text-align:center;font-size:.9rem;line-height:26px;font-weight:700}
+a{color:var(--accent);text-underline-offset:4px}
+.go{justify-content:center;gap:10px;border-radius:16px;background:var(--accent);color:#fff;font-size:1.14rem;font-weight:700;padding:15px 10px;text-decoration:none;box-shadow:0 3px 0 #772808}
+.go svg{width:22px;height:22px}
+.go:active{transform:translateY(2px);box-shadow:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #006b74;outline-offset:4px}
+strong.em{color:#962d0b}li span,.hint{text-wrap:pretty}
+.hint{font-size:.89rem;color:var(--soft);text-align:center;margin:14px auto 0}
+details{border-bottom:1px solid var(--rule);margin:0 5px}
+article+details{margin-top:16px}
+summary{font-weight:600;cursor:pointer;padding:13px 0}
+details p{padding:0 0 14px;font-size:.94rem}
+footer{justify-content:center;gap:16px;flex-wrap:wrap;font-size:.88rem;padding-top:18px}
+footer a{padding:4px 0}
+.note{font-size:.8rem;color:var(--soft);text-align:center;margin-top:9px}
+@media(max-height:680px){.art{width:135px;margin-top:8px}ol{margin:15px 0;gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" aria-hidden="true">
+  <rect x="1" y="1" width="78" height="78" rx="23" fill="#ffce83"/>
+  <g fill="#733914"><ellipse cx="17" cy="32" rx="6" ry="9" transform="rotate(-28 17 32)"/><ellipse cx="31" cy="21" rx="6.6" ry="9" transform="rotate(-10 31 21)"/><ellipse cx="49" cy="21" rx="6.6" ry="9" transform="rotate(10 49 21)"/><ellipse cx="63" cy="32" rx="6" ry="9" transform="rotate(28 63 32)"/>
+  <path d="M40 33C50 33 62 49 62 56Q62 68 50 65Q40 61 30 65Q18 68 18 56C18 49 30 33 40 33"/></g>
+  <path d="M30 51q3-5 6 0m8 0q3-5 6 0m-13 4q3 4 6 0" fill="none" stroke="#fff6e5" stroke-width="2.4" stroke-linecap="round"/>
+</svg> PawTap</strong><span>iPhone 測試版</span></header>
+<svg class="art" aria-hidden="true" viewBox="0 0 220 104">
+<path d="M173 91C218 104 215 59 195 67Q183 72 196 82" fill="none" stroke="#e78e41" stroke-width="14" stroke-linecap="round"/>
+<path fill="#f7af51" d="M47 94Q36 74 50 54L47 14Q47 2 59 9L82 24Q110 17 138 24L161 9Q173 2 173 14L170 54Q184 74 172 94Z"/>
+<path fill="#db7133" d="M56 21Q55 17 60 20L74 29 57 41ZM164 21Q165 17 160 20L146 29 163 41Z"/>
+<path d="M92 24l3 11m15-13v15m18-13-3 11" fill="none" stroke="#dc7732" stroke-width="7" stroke-linecap="round"/>
+<g fill="#422918"><ellipse cx="78" cy="60" rx="5" ry="7"/><ellipse cx="142" cy="60" rx="5" ry="7"/><path d="M105 62Q110 60 115 62L110 67Z"/></g>
+<path d="M110 66q-6 9-11 2m11-2q6 9 11 2" fill="none" stroke="#422918" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="24" y="84" width="172" height="20" rx="8" fill="#d8b48c"/>
+<path d="M33 101V89H66V101M73 101V89H144V101M151 101V89H186V101" stroke="#fffaf0" stroke-width="5" stroke-linejoin="round" fill="#fffaf0"/>
+<g fill="#ffca79"><rect x="52" y="77" rx="12" width="30" height="22"/><rect x="138" y="77" rx="12" width="30" height="22"/></g>
+</svg>
+<article>
+<h1>更新貓掌打字</h1>
+<p class="intro">已裝過的朋友，請保留舊版。</p>
+<ol>
+<li><span>用 <b>Safari</b> 開啟這頁，連上 Wi-Fi 和 <b>Clash Mi</b>。</span></li>
+<li><span>點下方按鈕，選「打開」，確認下載。</span></li>
+<li><span>沿用上次的帳號。<br><strong class="em">關閉「移除延伸功能」</strong>後按「安裝」。</span></li>
+</ol>
+<a class="go" id="install" href="ashellmini://baristore%20open%20ipa%20https%3A%2F%2Fgithub.com%2FShouwaPatora%2Fpawtap-download%2Freleases%2Fdownload%2Ftest%2FPawTap.ipa">用 BariStore 更新<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+<p class="hint">會開啟 a-Shell mini，請按提示確認。</p>
+</article>
+<details><summary>按了沒反應？</summary>
+<p>如果在 LINE 或 Instagram 裡，從選單選「在 Safari 中開啟」再試。若仍沒反應，<a href="https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.ipa">下載最新版 IPA</a>，回 BariStore 選「精選 → 添加 IPA → 選取檔案」。</p>
+<p>看到「Loopback VPN 未連接」時，到 Clash Mi 選好 BariStore 並按連線，再回去檢查。<a href="https://shouwapatora.github.io/pawtap-download/setup/#3">查看連線教學</a></p>
+</details>
+<details><summary>更新後，怎麼切換語言？</summary>
+<p>在「備忘錄」長按 🌐，選「貓掌注音」或 PawTap Keyboard。選完字後，點貓咪左邊的「注音、ABC、拼音、かな、한글」就能換語言。</p>
+<p>若鍵盤消失，先到「設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤」查看。找不到時，確認安裝時保留了鍵盤擴充。<a href="https://shouwapatora.github.io/pawtap-download/setup/#8">查看鍵盤設定</a></p>
+</details>
+<details><summary>「全部重新整理」會更新版本嗎？</summary>
+<p>這個按鈕用來續簽。要安裝新版，請回到這頁按「用 BariStore 更新」。可以把這頁加入 Safari 書籤，之後沿用同一個網址。</p>
+</details>
+<footer><a href="https://shouwapatora.github.io/pawtap-download/setup/">第一次安裝</a><a href="https://github.com/ShouwaPatora/pawtap-download#disclaimer">免責聲明</a></footer>
+<p class="note">BariStore 是第三方工具。本頁不會要求登入。</p>
+</main>
+</body>
+</html>

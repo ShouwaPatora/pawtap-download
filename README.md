@@ -12,7 +12,8 @@ iOS 27 以上可免電腦。從 LINE 收到連結，請選「用 Safari 開啟�
 **[🐾 已設定好 BariStore，直接安裝 →](https://shouwapatora.github.io/pawtap-download/setup/#7)**<br>
 請保持「移除延伸功能」關閉，才能保留貓掌鍵盤。
 
-**iPhone 已經裝過，要更新？** 連上 Wi-Fi 和 Clash Mi，用 Safari [直接回到第 7 步](https://shouwapatora.github.io/pawtap-download/setup/#7)，點「用 BariStore 安裝貓掌打字」，沿用簽署舊版的帳號並保留鍵盤擴充。先不要刪舊版。若只按「全部重新整理」，那是延長簽章期限。貓掌打字 App 內目前沒有更新按鈕。
+**[🐾 iPhone 已經裝過，直接更新 →](https://shouwapatora.github.io/pawtap-download/update/)**<br>
+用 Safari 開啟並保留原本的 App。沿用上次簽署的帳號，保持「移除延伸功能」關閉。「全部重新整理」只會續簽。
 
 **[🤖 Android 下載 PawTap.apk →](https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.apk)**<br>
 下載後開啟檔案，安裝完成再打開「貓掌打字」，依畫面提示啟用鍵盤。
