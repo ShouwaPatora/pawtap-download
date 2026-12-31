@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fff6e5">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>貓掌打字 PawTap · 第一次安裝</title>
+<meta name="description" content="iOS 27 以上，用 Safari 跟著一步步設定 BariStore、安裝貓掌打字。可在重開機後繼續。">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#422a20;background:#fff6e5;font:16px/1.65 system-ui,-apple-system,"PingFang TC",sans-serif;overflow-wrap:anywhere}
+main{max-width:480px;margin:auto;padding:max(20px,env(safe-area-inset-top)) clamp(15px,5vw,26px) max(22px,env(safe-area-inset-bottom))}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header a,.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:.91rem}
+.brand{font-weight:770;font-size:1.1rem;color:#43281a}
+svg{width:44px;flex-shrink:0}
+a,button{color:#953609;text-underline-offset:3px;touch-action:manipulation}
+button{border:0;background:none;cursor:pointer;font:inherit;padding:8px 0;text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #00786b;outline-offset:3px}
+[hidden]{display:none!important}
+article{margin:18px 0;background:#fffefd;border:1px solid #ecd5b5;border-radius:23px;box-shadow:0 5px 0 #f5e3ca;padding:clamp(16px,5vw,25px)}
+.row,.hint,details,footer,#copyarea{font-size:.92rem;color:#735344}
+.row b{color:#963708;font-variant-numeric:tabular-nums}
+progress{display:block;height:7px;width:100%;accent-color:#ae4316;border:0;border-radius:4px;overflow:hidden;margin:10px 0 22px;background:#f5e6d6}
+progress::-webkit-progress-bar{background:#f5e6d6}
+progress::-webkit-progress-value{background:#b34415;border-radius:4px}
+h1,h2{font-size:1.45rem;line-height:1.38;margin:0 0 12px;outline:none}
+p{margin:0 0 12px}
+.btn,.next{display:block;text-align:center;border-radius:14px;padding:13px 8px;font-size:1.02rem;font-weight:700;text-decoration:none;line-height:1.5}
+.btn{color:white;background:#a73c10;margin:18px 0 12px}
+.btn:active,.next:active{filter:brightness(.9)}
+.next{color:#84320c;background:#ffebd2;flex:1}
+.visited .next,#step8 .next{background:#006959;color:white}
+nav{border-top:1px solid #eedfcb;padding-top:14px;margin-top:18px;gap:18px}
+nav>a:first-child{padding:10px 0;flex-shrink:0}
+details{margin-top:12px}
+summary{color:#8d360d;font-weight:650;cursor:pointer;padding:6px 0}
+details p{margin:6px 0}
+.notice{border-left:3px solid #df8e42;background:#fff5e7;padding:10px 12px;font-size:.94rem;margin-bottom:14px;border-radius:4px 10px 10px 4px}
+footer{text-align:center}
+footer p{margin:8px 0}
+footer a{display:inline-block;padding:7px}
+#copyarea{background:#fff;border-radius:14px;margin-top:16px;padding:12px}
+#copyarea p{margin:0}
+#copyarea button{color:#803109;font-weight:700}
+code{font-weight:700;background:#fff1e0;border-radius:4px;padding:2px 4px}
+</style>
+<script src="steps.js" defer></script>
+</head>
+<body>
+<main>
+<header><a href="../" class="brand"><svg viewBox="0 0 80 80" aria-hidden="true">
+  <rect x="1" y="1" width="78" height="78" rx="23" fill="#ffce83"/>
+  <g fill="#733914"><ellipse cx="17" cy="32" rx="6" ry="9" transform="rotate(-28 17 32)"/><ellipse cx="31" cy="21" rx="6.6" ry="9" transform="rotate(-10 31 21)"/><ellipse cx="49" cy="21" rx="6.6" ry="9" transform="rotate(10 49 21)"/><ellipse cx="63" cy="32" rx="6" ry="9" transform="rotate(28 63 32)"/>
+  <path d="M40 33C50 33 62 49 62 56Q62 68 50 65Q40 61 30 65Q18 68 18 56C18 49 30 33 40 33"/></g>
+  <path d="M30 51q3-5 6 0m8 0q3-5 6 0m-13 4q3 4 6 0" fill="none" stroke="#fff6e5" stroke-width="2.4" stroke-linecap="round"/>
+</svg>貓掌打字</a><a href="#7">已設定好？跳到安裝</a></header>
+<aside id="copyarea" hidden><p>請用 Safari 開啟，才能順利切換 App。從選單選「用 Safari 開啟」，或複製連結貼到 Safari。</p><button id="copy" type="button">複製目前步驟的連結</button><span id="link" hidden></span></aside>
+<noscript><p>瀏覽器未啟用 JavaScript，請改看 <a href="https://github.com/ShouwaPatora/pawtap-download#baristore">完整步驟</a>。</p></noscript>
+<article>
+<div class="row"><b id="count" aria-live="polite">第 1 步，共 8 步</b><span id="phase">準備工具</span></div>
+<progress value="1" max="8" aria-label="安裝進度"></progress>
+
+<section id="step1">
+<h1>先裝 a-Shell mini</h1>
+<p>請用 <b>iOS 27 以上</b> 連上 Wi-Fi，在 Safari 操作。免電腦，先裝兩個免費工具。</p>
+<p class="notice">稍後會設定本機 VPN、開發者模式，並在第三方工具登入 Apple 帳號。請先看<a href="https://github.com/ShouwaPatora/pawtap-download#disclaimer">免責聲明</a>，確認信任再繼續。</p>
+<a class="btn" href="https://apps.apple.com/tw/app/a-shell-mini/id1543537943">到 App Store 取得 a-Shell mini ↗</a>
+<p class="hint">裝好後回到 Safari，按「下一步」。已安裝可直接繼續。</p>
+<nav><a href="../">回首頁</a><a class="next" href="#2">已裝好，下一步 →</a></nav>
+</section>
+
+<section id="step2" hidden>
+<h2>再裝 Clash Mi</h2>
+<p>這是讓 BariStore 和手機本身通訊的工具。安裝和續簽時會用到。</p>
+<a class="btn" href="https://apps.apple.com/tw/app/clash-mi/id6744321968">到 App Store 取得 Clash Mi ↗</a>
+<p class="hint">點「取得」。裝好後回到 Safari，下一步再設定連線。</p>
+<nav><a href="#1">上一步</a><a class="next" href="#3">已裝好，下一步 →</a></nav>
+</section>
+
+<section id="step3" hidden>
+<h2>連上手機的本機通道</h2>
+<p>點下方按鈕，在 Clash Mi 按「加入」或 <b>Add</b>。選擇 <b>BariStore</b> 並按連線。</p>
+<p class="hint">iPhone 會詢問是否加入 VPN 設定。確認是剛選的 <a href="https://barismd.github.io/BariStore/#install">BariStore 設定</a>，再自行決定是否允許。</p>
+<a class="btn" href="clashmi://install-config?url=https%3A%2F%2Fbarismd.github.io%2FBariStore%2Floopback.yaml&amp;name=BariStore">在 Clash Mi 加入 BariStore ↗</a>
+<p class="hint">顯示已連線後，回到 Safari。安裝期間保持連線。</p>
+<details><summary>沒有打開 Clash Mi？</summary><p>請確認已安裝 Clash Mi 並改用 Safari，或到 <a href="https://barismd.github.io/BariStore/#install">BariStore 安裝頁</a>選「加入到 Clash Mi」。</p></details>
+<nav><a href="#2">上一步</a><a class="next" href="#4">已連線，下一步 →</a></nav>
+</section>
+
+<section id="step4" hidden>
+<h2>安裝 BariStore</h2>
+<p>這個按鈕會在 a-Shell mini 下載並執行 <a href="https://barismd.github.io/BariStore/#install">BariStore 專案的安裝程式</a>。請只在信任來源時繼續。</p>
+<a class="btn" href="ashellmini://cd%20~/Documents%0Acurl%20-fsSL%20https%3A%2F%2Fbarismd.github.io%2FBariStore%2Finstall.sh%20%7C%20sh">啟動 BariStore 安裝程式 ↗</a>
+<p>選「打開」，停在 a-Shell mini 等到出現 <b>BariStore is installed</b>，再回 Safari。</p>
+<details><summary>沒反應或下載失敗？</summary><p>確認 a-Shell mini 已裝好、Clash Mi 已連線，並用 Safari 開啟。也可到 <a href="https://barismd.github.io/BariStore/#install">BariStore 安裝頁</a>點「開始安裝」。</p></details>
+<nav><a href="#3">上一步</a><a class="next" href="#5">安裝好了，下一步 →</a></nav>
+</section>
+
+<section id="step5" hidden>
+<h2>開啟開發者模式</h2>
+<p>在 BariStore 選「開始配對」，允許 a-Shell mini 取用區域網路。<b>保留浮動小視窗</b>，再到「設定 → 隱私權與安全性」滑到底。</p>
+<a class="btn" href="ashellmini://baristore">開啟 BariStore 去配對 ↗</a>
+<p>打開「開發者模式」，按提示重新啟動並確認。回到 Safari 後按下一步。已開啟可跳過。</p>
+<p class="notice">開發者模式會降低部分安全防護。只在了解風險、願意測試時開啟。</p>
+<details><summary>找不到開發者模式？</summary><p>先連 Wi-Fi。到「設定 → 隱私權與安全性 → 區域網路」確認已允許 a-Shell mini。再試一次「開始配對」，小視窗暫停時按播放，重新進入「隱私權與安全性」。<a href="https://github.com/ShouwaPatora/pawtap-download#developer-mode">查看詳細步驟</a></p></details>
+<details><summary>只有 a-Shell mini 的文字畫面？</summary><p>輸入 <code>baristore</code>，按換行。如果找不到這個指令，請回上一步確認安裝完成。</p></details>
+<nav><a href="#4">上一步</a><a class="next" href="#6">已開啟，下一步 →</a></nav>
+</section>
+
+<section id="step6" hidden>
+<h2>完成配對與登入</h2>
+<p>重開機後先到 <b>Clash Mi</b> 重新連線，再開 BariStore 點「開始配對」。如果已顯示配對碼，直接照下方操作。</p>
+<a class="btn" href="ashellmini://baristore">開啟 BariStore ↗</a>
+<p>到「設定 → 隱私權與安全性 → 開發者模式」底部按<b>「與 BariStore 配對」</b>，依提示輸入手機密碼和小視窗的六位數配對碼。</p>
+<p>回到 BariStore，用自己的 Apple 帳號完成設定。建議用獨立測試帳號。</p>
+<p class="hint">請勿把密碼、驗證碼或配對檔傳給任何人。這個網頁不會要求登入。</p>
+<nav><a href="#5">上一步</a><a class="next" href="#7">已配對，下一步 →</a></nav>
+</section>
+
+<section id="step7" hidden>
+<h2>安裝貓掌打字</h2>
+<p>確認已連上 Clash Mi。點下方按鈕，選「打開」並確認下載 PawTap。</p>
+<p class="notice"><b>「移除延伸功能」請保持關閉</b>，才能保留貓掌鍵盤。確認後再按「安裝」。</p>
+<a class="btn" id="install" href="ashellmini://baristore%20open%20ipa%20https%3A%2F%2Fgithub.com%2FShouwaPatora%2Fpawtap-download%2Freleases%2Fdownload%2Ftest%2FPawTap.ipa">用 BariStore 安裝貓掌打字 ↗</a>
+<details><summary>點了沒反應？</summary><p>改用 Safari，或<a href="https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.ipa">下載 PawTap.ipa</a>，到 BariStore「精選 → 添加 IPA → 選取檔案」手動安裝。若還沒設定 BariStore，請<a href="#1">從第一步開始</a>。</p></details>
+<nav><a href="#6">上一步</a><a class="next" href="#8">裝好了，啟用鍵盤 →</a></nav>
+</section>
+
+<section id="step8" hidden>
+<h2>叫出貓掌鍵盤</h2>
+<p>安裝完成後可中斷 Clash Mi。打開一次 PawTap，再到<b>「設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤」</b>選貓掌打字。</p>
+<p>在「備忘錄」長按 🌐 切換，試打幾個字。無須開啟「允許完整取用」。</p>
+<details><summary>顯示「不受信任的開發者」？</summary><p>到「設定 → 一般 → VPN 與裝置管理」，只信任剛才自己用來簽署的帳號。</p></details>
+<details><summary>清單找不到鍵盤？</summary><p>回上一步重新安裝，確認已關閉「移除延伸功能」。</p></details>
+<nav><a href="#7">上一步</a><a class="next" href="#done">可以打字了，完成 ✓</a></nav>
+</section>
+
+<section id="done" hidden>
+<h2>記得替鍵盤續簽</h2>
+<p>免費簽章每 7 天到期。建議第 6 天連上 Wi-Fi 和 Clash Mi，開啟 BariStore →「我的 App → 全部重新整理」，確認到期日更新。</p>
+<a class="btn" href="ashellmini://baristore">開啟 BariStore ↗</a>
+<nav><a href="#8">回上一步</a><a class="next" href="../">回貓掌打字首頁</a></nav>
+</section>
+</article>
+<footer>
+<p>用同一個 Safari 重新開啟，可接著上次的步驟。</p>
+<a href="#1">從頭開始</a> · <a href="https://github.com/ShouwaPatora/pawtap-download#baristore">完整教學</a> · <a href="https://github.com/ShouwaPatora/pawtap-download#disclaimer">免責聲明</a>
+<p>測試版 · 尚未在實體 iPhone 驗證</p>
+</footer>
+</main>
+</body>
+</html>

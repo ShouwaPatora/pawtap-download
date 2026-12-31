@@ -8,9 +8,11 @@
 
 > **下載前請先閱讀[測試版免責聲明](#disclaimer)。** 請保留系統鍵盤，測試時避免輸入敏感資料。
 
-**[📱 iPhone 點這裡安裝貓掌打字（免掃碼）](https://shouwapatora.github.io/pawtap-download/)**
+**[📱 第一次安裝？用 Safari 開啟，跟著下一步做](https://shouwapatora.github.io/pawtap-download/setup/)**
 
-已在 a-Shell mini 設定好 BariStore 的朋友，請用 Safari 開啟上方連結，點「用 BariStore 安裝貓掌打字」並確認下載。第一次使用請先看 [BariStore 三步設定](#baristore)。
+iOS 27 以上可免電腦。從 LINE 收到連結時，請選「用 Safari 開啟」。在同一瀏覽器會記住步驟編號，重開機後可繼續。授權、配對和登入需親自確認。
+
+[已設定好 BariStore，直接安裝貓掌打字](https://shouwapatora.github.io/pawtap-download/setup/#7) · [找不到開發者模式？](https://shouwapatora.github.io/pawtap-download/setup/#5) · [QR Code](#qr)
 
 | 裝置 | 下載 | 安裝方式 |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ PawTap 支援 **iOS 16 以上**。用 Safari 下載 IPA 後，還要用自己的
 <a id="baristore"></a>
 ### iOS 27 以上｜用 BariStore 安裝貓掌打字
 
-用 **Safari** 開這一頁，連上 **Wi-Fi**。全程用自己的 iPhone，不用電腦或傳輸線。只要完成下面三步，後面的其他安裝方法可以跳過。
+**[用 Safari 開始逐步安裝 →](https://shouwapatora.github.io/pawtap-download/setup/)** 連上 Wi-Fi，用自己的 iPhone 操作，不用電腦或傳輸線。以下是同一套流程的文字版，選一種跟著做就好。
 
 > BariStore 是第三方工具，會用到手機上的本機 VPN、開發者模式和 Apple 帳號。請先看[免責聲明](#disclaimer)，確認信任再繼續。建議用自己的測試帳號，別把密碼或驗證碼傳給別人。PawTap 尚未用這個方法在實體 iPhone 驗證。
 
