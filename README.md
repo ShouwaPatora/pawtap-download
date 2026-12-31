@@ -16,14 +16,45 @@
 <a id="iphone-install"></a>
 ## iPhone 免費安裝教學
 
-PawTap 需要 **iOS 16 或更新版本**。Safari 下載的 `PawTap.ipa` 是安裝檔，直接點開不會安裝。下面兩種方法都可用免費 Apple 帳號替自己的手機簽署，無須購買開發者會員。
+PawTap 支援 **iOS 16 以上**。用 Safari 下載 IPA 後，還要用自己的 Apple 帳號簽署才能安裝。以下是免費測試方式，請依裝置選一種。
 
-- **已經裝好 SideStore** → 直接從下方第 1 步開始，通常只用手機就能完成。
-- **還沒裝 SideStore** → 第一次需要借用電腦。如果現在只有手機，請先保留 IPA，等有電腦再進行。這裡介紹的兩種方式都無法在全新的 iPhone 上只靠 Safari 完成首次安裝。
+- **只有 iPhone，使用 iOS 27 以上** → [用 siboot X 安裝](#iphone-only)
+- **已經裝好 SideStore** → [在手機選取 IPA](#sidestore)
+- **可以用電腦和傳輸線** → [用 Sideloadly 安裝](#sideloadly)
 
-> PawTap 已通過 iOS 模擬器測試，尚未在實體 iPhone 驗證以下安裝方式。**請保留鍵盤擴充功能（App Extensions）**，移除後即使 App 能開啟，也不會有貓掌鍵盤。
+<a id="iphone-only"></a>
+### iOS 27 以上｜只用 iPhone 安裝 PawTap（實驗方式）
 
-### 方法一　使用 SideStore
+準備一支連上 Wi-Fi 的 iPhone。全程在自己的手機上操作，不用連電腦或加入別人的網路。手機需用 WireGuard 建立本機通道（Loopback），安裝和續簽時才需要開啟。**PawTap 尚未透過此方法在實體 iPhone 驗證。**
+
+> **先看帳號風險。** [siboot X](https://github.com/iamgasgass/sibootX) 是第三方工具，會要求 Apple 帳號、密碼及驗證碼，並保留登入狀態。請先評估是否信任它，建議用自己的獨立測試帳號。不願提供這些資料給第三方工具，就先別進行。不要把密碼、驗證碼、配對檔或通道設定檔傳給任何人。
+
+#### 1. 下載工具與鍵盤
+
+- 從 App Store 安裝 [a-Shell mini](https://apps.apple.com/tw/app/a-shell-mini/id1543537943) 和 [WireGuard](https://apps.apple.com/tw/app/wireguard/id1441195209)。
+- 用 Safari [下載 PawTap.ipa](https://github.com/ShouwaPatora/pawtap-download/releases/download/test/PawTap.ipa)，留在「檔案 → 下載項目」。不用解壓縮。
+
+#### 2. 第一次設定手機
+
+1. 到「設定 → 隱私權與安全性 → 開發者模式」開啟並依提示重開機。找不到這個選項時，先往下做，等工具開始配對時再回來看。
+2. 用 Safari 開啟 [siboot X 專案的 Running it 段落](https://github.com/iamgasgass/sibootX/blob/main/ashell/README.md#running-it)。確認網址是 `github.com/iamgasgass/sibootX`，找到「Then paste this line」下方以 `curl` 開頭、包含 `ashell/install.sh` 的那一行。這行會下載並執行第三方程式，確認信任後才複製到 **a-Shell mini**，按換行鍵執行。之後再開只要輸入 `sibootx`。
+3. 在 siboot X 選 **Set up Loopback → Save Loopback.conf**。若沒跳出提示，到 **Settings → Backup connection** 找。打開 WireGuard，按 **＋ → 從檔案或封存檔建立**，選剛存的 `Loopback.conf`，開啟 Loopback。回到 a-Shell mini。
+
+#### 3. 安裝 PawTap，保留鍵盤
+
+1. 在 **Install** 選 **Custom .ipa → Choose an IPA**，從「檔案」選取 `PawTap.ipa`。
+2. 展開 **Install options**，建議先把 **Remove extensions** 和 **Use main profile** 都關閉。第一項關閉可保留鍵盤，第二項關閉讓鍵盤有獨立的 App ID。按 **Install**。若詢問是否移除擴充功能，請選保留。
+3. 初次出現 **Start pairing** 時，點一下並保留顯示六位數的浮動小視窗。到「設定 → 隱私權與安全性 → 開發者模式」底部選 **Pair with siboot X**，依提示在系統設定中輸入手機密碼及配對碼。若剛開啟開發者模式並重開機，請重新開啟 Loopback 和 `sibootx`。
+4. 回到 a-Shell mini，依提示用自己的測試帳號簽署，等待安裝完成。若出現「不受信任的開發者」，到「設定 → 一般 → VPN 與裝置管理」，只信任剛才自己用來簽署的帳號。
+
+#### 4. 試打與續簽
+
+- **試打**　安裝後可關閉 Loopback。打開一次 PawTap，到「設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤」選「貓掌打字」或 PawTap。在「備忘錄」長按 🌐 切換鍵盤，試打幾個字，再到 LINE 試用。無須開啟「允許完整取用」。
+- **找不到鍵盤**　請確認安裝時沒有移除擴充功能，必要時照第 3 步重新簽署。只看到 App 圖示還不能確認鍵盤可用。
+- **續簽**　[免費簽章有效期為 7 天](https://developer.apple.com/help/account/basics/about-your-developer-account/)。建議第 6 天連上 Wi-Fi、開啟 Loopback，在 a-Shell mini 輸入 `sibootx`，到 **My apps → Refresh**，確認剩餘天數更新後再關閉 Loopback。
+
+<a id="sidestore"></a>
+### 使用 SideStore
 
 **第一次設定**　準備傳輸線、電腦、Wi-Fi 和自己的 Apple 帳號。依 [官方準備清單](https://docs.sidestore.io/docs/installation/prerequisites) 設定手機上的 VPN，並在電腦安裝 iloader。用傳輸線接上 iPhone，確認信任這台電腦，在 iloader 選取手機並按「Install SideStore (Stable)」。接著依 [官方安裝步驟](https://docs.sidestore.io/docs/installation/install) 完成信任、開發者模式和首次續簽。
 
@@ -36,7 +67,8 @@ PawTap 需要 **iOS 16 或更新版本**。Safari 下載的 `PawTap.ipa` 是安�
 
 **每週續簽**　免費簽章有效期為 7 天。請在到期前連上 Wi-Fi、開啟上述 VPN，到 My Apps 點「Refresh All」或各 App 旁的剩餘天數，確認 SideStore 和 PawTap 都已續簽。若 SideStore 本身已過期而無法開啟，可能需要再用電腦安裝。
 
-### 方法二　用電腦搭配 Sideloadly
+<a id="sideloadly"></a>
+### 用電腦搭配 Sideloadly
 
 1. 在 Windows 或 Mac 從 [Sideloadly 官網](https://sideloadly.io/) 安裝工具，並在電腦下載本頁的 IPA。
 2. 用傳輸線連接 iPhone，解鎖並確認信任這台電腦。
